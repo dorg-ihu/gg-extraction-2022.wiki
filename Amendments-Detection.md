@@ -8,4 +8,4 @@ The user initially needs to create an account on the website and manually track 
 
 ```python amendments_detector.py --filepath https://www.kodiko.gr/nomothesia/document/308558 --email example@example.com --password --br firefox```
 
-The supported browsers for this module is chrome and firefox.
+The supported browsers for this module are **chrome** and **firefox**.
