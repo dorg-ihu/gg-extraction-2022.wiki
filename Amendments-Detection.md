@@ -6,6 +6,6 @@ On this website one can find the amendments of a document as well as the source 
 We use scraping methods based on selenium library to access the content.  
 The user initially needs to create an account on the website and manually track the URLs of interest.
 
-`python amendments_detector.py --filepath https://www.kodiko.gr/nomothesia/document/308558 --email example@example.com --password --br firefox`
+```python amendments_detector.py --filepath https://www.kodiko.gr/nomothesia/document/308558 --email example@example.com --password --br firefox```
 
 The supported browsers for this module is chrome and firefox.
