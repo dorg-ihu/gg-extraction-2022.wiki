@@ -16,7 +16,7 @@ Incorporating the above steps into the .txt file, the main Parser aims to split 
 In other words, at this step we split the text into articles and the articles into paragraphs.  
 For articles, we rely on the implementation of a really interesting project in the same broader field, named [gsoc2018-3gm](https://github.com/eellak/gsoc2018-3gm).
 
-The paragraphs are obtained by spliting the article text on the numbering 1,2,3.
+The paragraphs are obtained by spliting the article text on the numbering 1,2,3. For example:
 
 ```
 Άρθρο 14
