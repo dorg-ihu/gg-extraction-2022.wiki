@@ -14,8 +14,7 @@ For that reason, based on the articles (pointer to PreParser page) that have bee
 
 In addition we also apply some [keyword existence](https://github.com/dorg-ihu/gg-extraction-2022/blob/testing/src/kw_dictionary.py) rules on each paragraph so as to create a set of paragraphs that we expect to contain information regarding relations.
 
-Having this set of paragraphs,  
-we also utilize a [rule-based named-entity recogntition](https://github.com/dorg-ihu/gg-extraction-2022/blob/testing/rbner/rbNER.py) module that mainly consists of a specific regular expression.
+Having this set of paragraphs, we also utilized a [rule-based named-entity recogntition](https://github.com/dorg-ihu/gg-extraction-2022/blob/testing/rbner/rbNER.py) module that mainly consists of a specific regular expression.
 This expression actually describes the following rule:  
 * Keep consecutive words that have their first letter capitalized and may contain in-between words like (και)(του)(της)(των)
 
