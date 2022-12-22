@@ -27,3 +27,28 @@ This task differs from Relation Extraction in terms of paragraph structure. In o
 όφελος του πολίτη
 ```
 
+A general pattern does not exist, thus the tool initially categorizes the depth of each level and afterwards searches for an [entity](https://github.com/dorg-ihu/gg-extraction-2022/blob/testing/rbner/rbNER.py) (described on [Relation Extraction](https://github.com/dorg-ihu/gg-extraction-2022/wiki/Relation-Extraction)) on different levels. It assumes that finding an entity, means that instances on higher depth are responsibilities.  
+On the example above the entity is located on level=0 so all the existing instances are considered as responsibilities.
+
+On the other hand,
+
+```
+β. Αρμοδιότητες του Τμήματος Διοίκησης Ανθρώπινου 
+Δυναμικού Εποπτευομένων Φορέων: 
+αα) Η επιμέλεια θεμάτων που αφορούν ...
+ββ) Η επεξεργασία και τήρηση στοιχείων ...
+γ. Αρμοδιότητες του Τμήματος Οργάνωσης και Απλούστευσης Διαδικασιών ΥΠ.Ε.Κ.Α.Α. και ΣΕΠΕ:
+αα) Ο χειρισμός θεμάτων οργάνωσης ...
+ββ) Η μέριμνα για την έκδοση αποφάσεων ...
+δ. Αρμοδιότητες του Τμήματος Οργάνωσης και Απλούστευσης Διαδικασιών Εποπτευόμενων Φορέων:
+αα) Ο χειρισμός θεμάτων οργάνωσης ...
+ββ) Η μέριμνα για την κατάρτιση, αξιολόγηση και ανασχεδιασμό ...
+```
+
+if the entity is located on depth=1, the instances on depth=2 are marked as responsibilities.
+
+
+## Evaluation
+The described approach was evaluated on a custom testset that contains 47 articles and 1055 responsibilities in total.  
+
+The accuracy in terms of responsibilities was 70%. 
