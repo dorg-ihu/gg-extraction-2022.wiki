@@ -35,7 +35,10 @@ On the above paragraph which is a typical example, we apply straightforward rule
 Finally, form pairs the two pairs.
 
 ### Machine Learning
-blah blah
+* Based on Greek Legal Bert Language Model
+* Custom NER
+* Custom RE
+* Pipeline => Paragraphs/Ner/Clf/PostProcessingRules
 
 ## Comparison
 
