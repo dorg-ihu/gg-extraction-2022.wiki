@@ -33,6 +33,8 @@ The paragraphs are obtained by spliting the article text on the numbering 1,2,3.
 β) Τμήμα Διοικητικής Μέριμνας.
 ```
 
+(on this article only the first two paragraphs are shown for the sake of space)
+
 After carefully inspecting a plethora of such documents we concluded that usually:
 * the Paragraph 1 describes **business objective/επιχειρησιακό στόχο** or **strategic purpose/στρατηγικό σκοπό**.
 * the Paragraph 2 describes relations between units
