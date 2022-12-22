@@ -32,7 +32,7 @@ On the above paragraph which is a typical example, we apply straightforward rule
 * Check if the part of text until the colon contains an entity
 * Split the part of text after the colon to individual instances (in this case 2)
 
-Finally, form pairs the two pairs.
+If those instances contain words like (Διεύθυνση)(Τμήμα) etc. then are considered as subunits. Thus, we finally form pairs with the initial unit that regex matched and the instances the follow the colon character.
 
 ### Machine Learning
 * Based on Greek Legal Bert Language Model
